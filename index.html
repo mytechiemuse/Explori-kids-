@@ -196,6 +196,9 @@ footer .cats{font-size:.9rem;color:#9fb9e2}
   .books{grid-template-columns:1fr;max-width:440px;margin:0 auto}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+/* Mobile fix (2026-12-24): book grid fits small phones, no sideways scroll */
+body{overflow-x:hidden;overflow-x:clip}
+@media (max-width:560px){.books{grid-template-columns:1fr}}
 </style>
 <link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#ff9f1c"><link rel="apple-touch-icon" href="icon.svg"></head>
 <body>
